@@ -1,0 +1,135 @@
+body {
+    background-color: #dfa6fe;
+    color: #000000;
+    font-family: 'Arial', sans-serif;
+}
+
+header {
+    background-color: #9e33cb;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.lema {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+
+h1, h2, h3 {
+    margin-bottom: 15px;
+    color: #410f7d;
+}
+
+h1{
+    text-align: center;
+    padding: 40px 20px;
+}
+.derecha {
+  text-align: right;  
+  margin-top: 20px;
+}
+
+.derecha img {
+  display: block;     
+  margin-left: auto;  
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.imagenes {
+    display: flex;
+    justify-content: center; 
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.imagenes img{
+    width: 300px;
+    border-radius: 8px;
+    
+}
+
+
+.imagenes-izquierda {
+    text-align: left;
+    margin-left: 40px;   
+    margin-top: 40px;
+}
+
+.imagenes-derecha {
+    margin-right: 40px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.imagenes-derecha h3 {
+    margin: 0 0 10px 0; 
+}
+
+.imagenes-derecha img {
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+
+
+.videos-contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+    max-width: 900px; 
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.fila-centro {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.video iframe {
+    width: 420px; 
+    height: 250px;
+    border-radius: 8px;
+}
+
+ul, ol {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+
+footer {
+    background-color: #9e12da;
+    padding: 20px 0;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer .footer-links a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 15px;
+    background-color: #b943ce;
+}
+
+
+@media (max-width: 768px) {
+    .imagenes, .videos{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
